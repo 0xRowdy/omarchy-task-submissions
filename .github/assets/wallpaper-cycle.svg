@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 362" width="960" height="362" role="img" aria-labelledby="title description">
+  <title id="title">Two quick presses of Next background</title>
+  <desc id="description">Starting on a moonlit mountain, the first press selects a sunset. The broken version repeats the sunset on the second press. The fixed version advances to the forest.</desc>
+  <defs>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#293577"/><stop offset="1" stop-color="#ab9ffa"/>
+    </linearGradient>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#cb5373"/><stop offset="1" stop-color="#ffce79"/>
+    </linearGradient>
+    <linearGradient id="dawn" x2="0" y2="1">
+      <stop stop-color="#49aec0"/><stop offset="1" stop-color="#cef5c1"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="190" height="108" rx="8"/></clipPath>
+    <g id="a" clip-path="url(#frame)">
+      <path fill="url(#night)" d="M0 0h190v108H0z"/>
+      <path fill="#ffffdd" d="M40 14a18 18 0 1 0 22 22A19 19 0 0 1 40 14"/>
+      <path stroke="#fff" stroke-width="2.2" stroke-linecap="round" d="M16 19h0m12 34h0m45-31h0m19 16h0m19-23h0m56 9h0m-9 24h0m-78-1h0"/>
+      <path fill="#5652a4" d="M0 88 70 48l19 11 37-34 64 54v29H0"/>
+      <path fill="#d9d4ff" d="m93 55 33-30 30 25-16-5 1 7-14-10-12 12 1-7z"/>
+      <path fill="#2c306e" d="m0 62 44 14 29-19 41 16 22-10 54 16v29H0"/>
+      <path fill="#181d48" d="m0 76 41 8 38 14 53-16 58-19v45H0"/>
+    </g>
+    <g id="b" clip-path="url(#frame)">
+      <path fill="url(#dusk)" d="M0 0h190v108H0z"/>
+      <circle cx="105" cy="50" r="31" fill="#ffeb9f"/>
+      <path fill="#df755f" d="M0 38q28-3 59 16t60 7 71-22v69H0"/>
+      <path fill="#af4456" d="M0 51q25-4 60 15t72 0 58-9v51H0"/>
+      <path fill="#702c50" d="M0 84q38-19 85 0t105-14v38H0"/>
+      <path fill="#401f40" d="M0 75q44 26 98 18t92-6v21H0"/>
+      <path fill="none" stroke="#712f4b" stroke-width="2" d="M36 28q5-1 8 3 2-5 7-5m6-10q4 0 6 3 2-4 6-4"/>
+    </g>
+    <path id="pine" d="M0 0 9 20H5l9 15H8l10 17H2v10h-4V52h-16l10-17h-6l9-15h-4z"/>
+    <g id="c" clip-path="url(#frame)">
+      <path fill="url(#dawn)" d="M0 0h190v108H0z"/>
+      <circle cx="77" cy="41" r="19" fill="#f3ffcc"/>
+      <path fill="#549fa1" d="M0 29 66 66l51-33 73 32v43H0"/>
+      <path fill="#268181" d="M0 66 43 47l51 26 57-28 39 15v48H0"/>
+      <path fill="#92d7b8" d="M0 74h190v34H0z"/>
+      <path stroke="#d7f0bc" stroke-width="2" d="M55 80h47m-37 6h28m-41 7h30"/>
+      <g fill="#155f61">
+        <use xlink:href="#pine" transform="translate(39 46) scale(.8)"/>
+        <use xlink:href="#pine" transform="translate(134 42) scale(.91)"/>
+        <use xlink:href="#pine" transform="translate(175 22) scale(1.3)"/>
+      </g>
+      <g fill="#103f46">
+        <path d="M0 78q34 4 77 30H0m190-28q-39 3-112 28h112"/>
+        <use xlink:href="#pine" transform="translate(13 17) scale(1.45)"/>
+        <use xlink:href="#pine" transform="translate(49 61) scale(.69)"/>
+        <use xlink:href="#pine" transform="translate(152 17) scale(1.5)"/>
+        <use xlink:href="#pine" transform="translate(117 59) scale(.7)"/>
+      </g>
+    </g>
+    <path id="arrow" d="M0 0h37m-10-10 10 10-10 10" fill="none" stroke="#99b1bc" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  </defs>
+
+  <rect width="960" height="362" rx="16" fill="#101b26"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+    <g fill="#d5e0e9" font-size="24" text-anchor="middle">
+      <text x="284" y="41">Start</text>
+      <text x="554" y="41">First press</text>
+      <text x="824" y="41">Second press</text>
+    </g>
+    <g transform="translate(0 65)">
+      <text x="30" y="49" font-size="28" fill="#ff9e96">Broken</text>
+      <text x="30" y="78" font-size="21" fill="#d5e0e9" font-weight="normal">Repeats</text>
+      <use xlink:href="#a" x="189"/><use xlink:href="#arrow" x="400" y="54"/>
+      <use xlink:href="#b" x="459"/><use xlink:href="#arrow" x="670" y="54"/>
+      <use xlink:href="#b" x="729"/>
+      <rect x="724" y="-5" width="200" height="118" rx="12" stroke="#ff9e96" stroke-width="3" fill="none"/>
+    </g>
+    <path d="M30 195H930" stroke="#354655"/>
+    <g transform="translate(0 217)">
+      <text x="30" y="49" font-size="28" fill="#78e6bb">Fixed</text>
+      <text x="30" y="78" font-size="21" fill="#d5e0e9" font-weight="normal">Advances</text>
+      <use xlink:href="#a" x="189"/><use xlink:href="#arrow" x="400" y="54"/>
+      <use xlink:href="#b" x="459"/><use xlink:href="#arrow" x="670" y="54"/>
+      <use xlink:href="#c" x="729"/>
+      <rect x="724" y="-5" width="200" height="118" rx="12" stroke="#78e6bb" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+</svg>
