@@ -3,7 +3,7 @@
 What breaks on your Omarchy desktop that an AI agent still struggles to fix?
 Send us a reproducible task for [RL training or benchmarking](https://0xsero.github.io/omarchy-bench/).
 
-**One month after launch, we'll award $100 each to the top 10 submissions.**
+**This is a one-time contest.** One month after launch, we'll judge the submissions and award **$100 each to the top 10**.
 
 1. Fork this repo and copy [font-alias](examples/font-alias) or [wallpaper-cycle](examples/wallpaper-cycle) into `tasks/your-task-name/`.
 2. Follow the [template](tasks/README.md) to replace the example and label your task.
