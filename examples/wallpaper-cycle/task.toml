@@ -1,0 +1,18 @@
+schema_version = "1.4"
+artifacts = ["/app/helper.py"]
+
+[metadata]
+track = "rl"
+category = "desktop-dev"
+difficulty = "medium"
+tags = ["wallpaper", "state", "wraparound"]
+source = "https://github.com/omacom/omarchy/blob/b7e2b6069b5c3aba1d474ce1a6b86db57fb2612e/bin/omarchy-theme-bg-next"
+difficulty_explanation = "Rapid presses race the symlink update. A fix that trusts only the link passes slow presses but repeats a wallpaper."
+
+[environment]
+network_mode = "no-network"
+
+[verifier]
+environment_mode = "separate"
+network_mode = "no-network"
+timeout_sec = 60

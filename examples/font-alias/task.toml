@@ -1,0 +1,18 @@
+schema_version = "1.4"
+artifacts = ["/app/helper.py"]
+
+[metadata]
+track = "benchmark"
+category = "desktop-dev"
+difficulty = "easy"
+tags = ["fontconfig", "parsing"]
+source = "https://github.com/omacom/omarchy/blob/b7e2b6069b5c3aba1d474ce1a6b86db57fb2612e/bin/omarchy-font-current"
+difficulty_explanation = "One parsing rule fixes aliases, but splitting on spaces breaks valid family names."
+
+[environment]
+network_mode = "no-network"
+
+[verifier]
+environment_mode = "separate"
+network_mode = "no-network"
+timeout_sec = 60

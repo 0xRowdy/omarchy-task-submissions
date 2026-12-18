@@ -1,0 +1,27 @@
+name: Task completion
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@94527f2e458b27549849d47d273a16bec83a01e9 # v7
+        with:
+          enable-cache: false
+      - name: Check the submitted task
+        if: github.event_name == 'pull_request'
+        run: git show HEAD^1:.github/check.py | python3 -I - --pr
+      - name: Check both examples
+        if: github.event_name == 'push'
+        run: python3 .github/check.py examples
